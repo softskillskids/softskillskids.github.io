@@ -3,8 +3,8 @@
   "publisher": "Soft Skills Kids",
   "site_url": "https://softskillskids.github.io",
   "language": "en",
-  "count": 23,
-  "updated_at": "2026-11-25T15:00:28+00:00",
+  "count": 24,
+  "updated_at": "2026-11-28T15:00:20+00:00",
   "usage": {
     "cost": "free",
     "stated_scope": "home_and_classroom_use",
@@ -20,6 +20,51 @@
     "accepts_child_personal_data": false
   },
   "resources": [
+    {
+      "id": "i-cant-do-it-yet",
+      "language": "en",
+      "title": "I Can't Do It Yet",
+      "skill": "Learning & Perseverance",
+      "age_range": {
+        "min": 3,
+        "max": 8
+      },
+      "description": "🌐 Visit our website for more: softskillskids.github.io — free colouring pages, quiz & certificate!",
+      "published_at": "2026-11-28T15:00:20+00:00",
+      "page_url": "https://softskillskids.github.io/songs/i-cant-do-it-yet/",
+      "video_url": "https://www.youtube.com/watch?v=AXBYv47hBwI",
+      "thumbnail_url": "https://softskillskids.github.io/songs/i-cant-do-it-yet/video.jpg",
+      "downloads": [
+        {
+          "type": "lyrics",
+          "format": "application/pdf",
+          "url": "https://softskillskids.github.io/songs/i-cant-do-it-yet/lyrics.pdf"
+        },
+        {
+          "type": "activity_sheet",
+          "format": "application/pdf",
+          "url": "https://softskillskids.github.io/songs/i-cant-do-it-yet/activity-sheet.pdf"
+        },
+        {
+          "type": "coloring_pages",
+          "format": "application/pdf",
+          "url": "https://softskillskids.github.io/songs/i-cant-do-it-yet/coloring-pages.pdf"
+        }
+      ],
+      "activity_prompt": "Draw something you cannot do yet. Draw one small step you can practise and a person you can ask for help. Try saying: I cannot do it yet. I can try one small step.",
+      "discussion_prompts": [
+        "What is something you cannot do yet?",
+        "Who could help you with one small step?",
+        "What could you try differently?"
+      ],
+      "lesson": null,
+      "quiz_url": "https://softskillskids.github.io/songs/i-cant-do-it-yet/#quiz",
+      "certificate": {
+        "url": "https://softskillskids.github.io/songs/i-cant-do-it-yet/#quiz",
+        "creation": "local_browser",
+        "is_qualification": false
+      }
+    },
     {
       "id": "your-turn-my-turn",
       "language": "en",
