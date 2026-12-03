@@ -3,8 +3,8 @@
   "publisher": "Soft Skills Kids",
   "site_url": "https://softskillskids.github.io",
   "language": "en",
-  "count": 24,
-  "updated_at": "2026-11-28T15:00:20+00:00",
+  "count": 25,
+  "updated_at": "2026-12-01T15:00:23+00:00",
   "usage": {
     "cost": "free",
     "stated_scope": "home_and_classroom_use",
@@ -20,6 +20,51 @@
     "accepts_child_personal_data": false
   },
   "resources": [
+    {
+      "id": "i-wonder-why",
+      "language": "en",
+      "title": "I Wonder Why",
+      "skill": "Curiosity & Questions",
+      "age_range": {
+        "min": 3,
+        "max": 8
+      },
+      "description": "Mia observes a snail, Jay and friends try different straws, and Lily watches and draws the moon. A song about noticing, asking questions and exploring safely.",
+      "published_at": "2026-12-01T15:00:23+00:00",
+      "page_url": "https://softskillskids.github.io/songs/i-wonder-why/",
+      "video_url": "https://www.youtube.com/watch?v=5pSCI5qrgig",
+      "thumbnail_url": "https://softskillskids.github.io/songs/i-wonder-why/video.jpg",
+      "downloads": [
+        {
+          "type": "lyrics",
+          "format": "application/pdf",
+          "url": "https://softskillskids.github.io/songs/i-wonder-why/lyrics.pdf"
+        },
+        {
+          "type": "activity_sheet",
+          "format": "application/pdf",
+          "url": "https://softskillskids.github.io/songs/i-wonder-why/activity-sheet.pdf"
+        },
+        {
+          "type": "coloring_pages",
+          "format": "application/pdf",
+          "url": "https://softskillskids.github.io/songs/i-wonder-why/coloring-pages.pdf"
+        }
+      ],
+      "activity_prompt": "Draw something you wonder about. With a grown-up, draw one safe way to observe it or look for information.",
+      "discussion_prompts": [
+        "What do you wonder about?",
+        "How could we find out safely?",
+        "What changed between your observations?"
+      ],
+      "lesson": null,
+      "quiz_url": "https://softskillskids.github.io/songs/i-wonder-why/#quiz",
+      "certificate": {
+        "url": "https://softskillskids.github.io/songs/i-wonder-why/#quiz",
+        "creation": "local_browser",
+        "is_qualification": false
+      }
+    },
     {
       "id": "i-cant-do-it-yet",
       "language": "en",
