@@ -3,8 +3,8 @@
   "publisher": "Soft Skills Kids",
   "site_url": "https://softskillskids.github.io",
   "language": "en",
-  "count": 25,
-  "updated_at": "2026-12-01T15:00:23+00:00",
+  "count": 26,
+  "updated_at": "2026-12-04T15:00:00+00:00",
   "usage": {
     "cost": "free",
     "stated_scope": "home_and_classroom_use",
@@ -20,6 +20,51 @@
     "accepts_child_personal_data": false
   },
   "resources": [
+    {
+      "id": "think-before-i-choose",
+      "language": "en",
+      "title": "Think Before I Choose",
+      "skill": "Thoughtful Choices",
+      "age_range": {
+        "min": 3,
+        "max": 8
+      },
+      "description": "Max chooses a safer bike path, Mia chooses a notebook before a toy, and Jay and Rosie find a second chair. A song about pausing and thinking before making a choice.",
+      "published_at": "2026-12-04T15:00:00+00:00",
+      "page_url": "https://softskillskids.github.io/songs/think-before-i-choose/",
+      "video_url": "https://www.youtube.com/watch?v=_CWWOn1s2AY",
+      "thumbnail_url": "https://softskillskids.github.io/songs/think-before-i-choose/video.jpg",
+      "downloads": [
+        {
+          "type": "lyrics",
+          "format": "application/pdf",
+          "url": "https://softskillskids.github.io/songs/think-before-i-choose/lyrics.pdf"
+        },
+        {
+          "type": "activity_sheet",
+          "format": "application/pdf",
+          "url": "https://softskillskids.github.io/songs/think-before-i-choose/activity-sheet.pdf"
+        },
+        {
+          "type": "coloring_pages",
+          "format": "application/pdf",
+          "url": "https://softskillskids.github.io/songs/think-before-i-choose/coloring-pages.pdf"
+        }
+      ],
+      "activity_prompt": "Draw two choices. With a grown-up, talk about what might happen. Circle a choice that is safe, kind or helpful.",
+      "discussion_prompts": [
+        "What did you notice in the song?",
+        "How did the friends feel?",
+        "Where could we practise this skill at home?"
+      ],
+      "lesson": null,
+      "quiz_url": "https://softskillskids.github.io/songs/think-before-i-choose/#quiz",
+      "certificate": {
+        "url": "https://softskillskids.github.io/songs/think-before-i-choose/#quiz",
+        "creation": "local_browser",
+        "is_qualification": false
+      }
+    },
     {
       "id": "i-wonder-why",
       "language": "en",
