@@ -3,8 +3,8 @@
   "publisher": "Soft Skills Kids",
   "site_url": "https://softskillskids.github.io",
   "language": "en",
-  "count": 26,
-  "updated_at": "2026-12-04T15:00:00+00:00",
+  "count": 27,
+  "updated_at": "2026-12-07T15:00:20+00:00",
   "usage": {
     "cost": "free",
     "stated_scope": "home_and_classroom_use",
@@ -20,6 +20,51 @@
     "accepts_child_personal_data": false
   },
   "resources": [
+    {
+      "id": "one-more-try",
+      "language": "en",
+      "title": "One More Try",
+      "skill": "Perseverance & Rest",
+      "age_range": {
+        "min": 3,
+        "max": 8
+      },
+      "description": "Max changes his block tower base, Lily rests and tries skating again, and Jay practises a rhythm slowly. A song about trying, learning, resting and returning.",
+      "published_at": "2026-12-07T15:00:20+00:00",
+      "page_url": "https://softskillskids.github.io/songs/one-more-try/",
+      "video_url": "https://www.youtube.com/watch?v=IIoZhm9KvMY",
+      "thumbnail_url": "https://softskillskids.github.io/songs/one-more-try/video.jpg",
+      "downloads": [
+        {
+          "type": "lyrics",
+          "format": "application/pdf",
+          "url": "https://softskillskids.github.io/songs/one-more-try/lyrics.pdf"
+        },
+        {
+          "type": "activity_sheet",
+          "format": "application/pdf",
+          "url": "https://softskillskids.github.io/songs/one-more-try/activity-sheet.pdf"
+        },
+        {
+          "type": "coloring_pages",
+          "format": "application/pdf",
+          "url": "https://softskillskids.github.io/songs/one-more-try/coloring-pages.pdf"
+        }
+      ],
+      "activity_prompt": "Draw something you want to practise. With a grown-up, choose one small step, a different way, and a time to rest.",
+      "discussion_prompts": [
+        "What did you notice in the song?",
+        "How did the friends feel?",
+        "Where could we practise this skill at home?"
+      ],
+      "lesson": null,
+      "quiz_url": "https://softskillskids.github.io/songs/one-more-try/#quiz",
+      "certificate": {
+        "url": "https://softskillskids.github.io/songs/one-more-try/#quiz",
+        "creation": "local_browser",
+        "is_qualification": false
+      }
+    },
     {
       "id": "think-before-i-choose",
       "language": "en",
