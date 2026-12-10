@@ -3,8 +3,8 @@
   "publisher": "Soft Skills Kids",
   "site_url": "https://softskillskids.github.io",
   "language": "en",
-  "count": 27,
-  "updated_at": "2026-12-07T15:00:20+00:00",
+  "count": 28,
+  "updated_at": "2026-12-10T15:00:32+00:00",
   "usage": {
     "cost": "free",
     "stated_scope": "home_and_classroom_use",
@@ -20,6 +20,51 @@
     "accepts_child_personal_data": false
   },
   "resources": [
+    {
+      "id": "im-sorry-lets-make-it-right",
+      "language": "en",
+      "title": "I'm Sorry, Let's Make It Right",
+      "skill": "Apologies & Responsibility",
+      "age_range": {
+        "min": 3,
+        "max": 8
+      },
+      "description": "🌐 Visit our website for more: softskillskids.github.io — free colouring pages, quiz & certificate!",
+      "published_at": "2026-12-10T15:00:32+00:00",
+      "page_url": "https://softskillskids.github.io/songs/im-sorry-lets-make-it-right/",
+      "video_url": "https://www.youtube.com/watch?v=hP0FgRf5YGQ",
+      "thumbnail_url": "https://softskillskids.github.io/songs/im-sorry-lets-make-it-right/video.jpg",
+      "downloads": [
+        {
+          "type": "lyrics",
+          "format": "application/pdf",
+          "url": "https://softskillskids.github.io/songs/im-sorry-lets-make-it-right/lyrics.pdf"
+        },
+        {
+          "type": "activity_sheet",
+          "format": "application/pdf",
+          "url": "https://softskillskids.github.io/songs/im-sorry-lets-make-it-right/activity-sheet.pdf"
+        },
+        {
+          "type": "coloring_pages",
+          "format": "application/pdf",
+          "url": "https://softskillskids.github.io/songs/im-sorry-lets-make-it-right/coloring-pages.pdf"
+        }
+      ],
+      "activity_prompt": "Draw a mistake and a way to help repair it. With a grown-up, practise: I did this. I am sorry. How can I help? Listen without asking for immediate forgiveness.",
+      "discussion_prompts": [
+        "What happened, and who was affected?",
+        "How could you listen and ask how to help?",
+        "What could you try differently next time?"
+      ],
+      "lesson": null,
+      "quiz_url": "https://softskillskids.github.io/songs/im-sorry-lets-make-it-right/#quiz",
+      "certificate": {
+        "url": "https://softskillskids.github.io/songs/im-sorry-lets-make-it-right/#quiz",
+        "creation": "local_browser",
+        "is_qualification": false
+      }
+    },
     {
       "id": "one-more-try",
       "language": "en",
