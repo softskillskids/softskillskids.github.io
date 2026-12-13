@@ -3,8 +3,8 @@
   "publisher": "Soft Skills Kids",
   "site_url": "https://softskillskids.github.io",
   "language": "en",
-  "count": 28,
-  "updated_at": "2026-12-10T15:00:32+00:00",
+  "count": 29,
+  "updated_at": "2026-12-13T15:00:20Z",
   "usage": {
     "cost": "free",
     "stated_scope": "home_and_classroom_use",
@@ -1346,6 +1346,36 @@
         "https://softskillskids.github.io/songs/i-can-feel-what-you-feel/",
         "https://softskillskids.github.io/songs/we-can-do-it-together/",
         "https://softskillskids.github.io/songs/eyes-looking-ears-listening/"
+      ]
+    },
+    {
+      "id": "collection-calm-and-confident",
+      "resource_type": "collection",
+      "language": "en",
+      "title": "Calm & Confident Songs for Kids 🌟 Never Give Up, Calm Down, Use Your Words | 18 Min Sing-Along",
+      "description": "Continuous sing-along songs. Find each song’s free activities, colouring pages and quiz below.",
+      "published_at": "2026-12-13T15:00:20Z",
+      "duration": "PT17M51S",
+      "page_url": "https://softskillskids.github.io/collections/calm-and-confident/",
+      "video_url": "https://www.youtube.com/watch?v=xiuFqtfTxxI",
+      "thumbnail_url": "https://softskillskids.github.io/collections/calm-and-confident/video.jpg",
+      "downloads": [],
+      "quiz_url": null,
+      "certificate": null,
+      "age_range": {
+        "min": 3,
+        "max": 8
+      },
+      "skill": "Social and emotional skills",
+      "activity_prompt": null,
+      "discussion_prompts": [],
+      "lesson": null,
+      "included_resources": [
+        "https://softskillskids.github.io/songs/try-again/",
+        "https://softskillskids.github.io/songs/i-can-solve-it/",
+        "https://softskillskids.github.io/songs/i-believe-in-me/",
+        "https://softskillskids.github.io/songs/stop/",
+        "https://softskillskids.github.io/songs/use-your-words/"
       ]
     }
   ]
