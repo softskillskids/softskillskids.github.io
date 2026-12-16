@@ -3,8 +3,8 @@
   "publisher": "Soft Skills Kids",
   "site_url": "https://softskillskids.github.io",
   "language": "en",
-  "count": 29,
-  "updated_at": "2026-12-13T15:00:20Z",
+  "count": 30,
+  "updated_at": "2026-12-16T15:00:35Z",
   "usage": {
     "cost": "free",
     "stated_scope": "home_and_classroom_use",
@@ -1376,6 +1376,36 @@
         "https://softskillskids.github.io/songs/i-believe-in-me/",
         "https://softskillskids.github.io/songs/stop/",
         "https://softskillskids.github.io/songs/use-your-words/"
+      ]
+    },
+    {
+      "id": "collection-friendship-and-good-choices",
+      "resource_type": "collection",
+      "language": "en",
+      "title": "Friendship & Good Choices Songs for Kids 💛 Respect, Patience, Self-Control | 19 Min Sing-Along",
+      "description": "Continuous sing-along songs. Find each song’s free activities, colouring pages and quiz below.",
+      "published_at": "2026-12-16T15:00:35Z",
+      "duration": "PT19M28S",
+      "page_url": "https://softskillskids.github.io/collections/friendship-and-good-choices/",
+      "video_url": "https://www.youtube.com/watch?v=7W4R8rfhgWM",
+      "thumbnail_url": "https://softskillskids.github.io/collections/friendship-and-good-choices/video.jpg",
+      "downloads": [],
+      "quiz_url": null,
+      "certificate": null,
+      "age_range": {
+        "min": 3,
+        "max": 8
+      },
+      "skill": "Social and emotional skills",
+      "activity_prompt": null,
+      "discussion_prompts": [],
+      "lesson": null,
+      "included_resources": [
+        "https://softskillskids.github.io/songs/friends/",
+        "https://softskillskids.github.io/songs/respect/",
+        "https://softskillskids.github.io/songs/good-things/",
+        "https://softskillskids.github.io/songs/stop-think-choose/",
+        "https://softskillskids.github.io/songs/ask-for-help/"
       ]
     }
   ]
