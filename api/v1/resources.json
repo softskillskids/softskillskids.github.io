@@ -3,8 +3,8 @@
   "publisher": "Soft Skills Kids",
   "site_url": "https://softskillskids.github.io",
   "language": "en",
-  "count": 30,
-  "updated_at": "2026-12-16T15:00:35Z",
+  "count": 31,
+  "updated_at": "2026-12-19T15:00:23+00:00",
   "usage": {
     "cost": "free",
     "stated_scope": "home_and_classroom_use",
@@ -20,6 +20,51 @@
     "accepts_child_personal_data": false
   },
   "resources": [
+    {
+      "id": "the-best-gift-is-kindness",
+      "language": "en",
+      "title": "The Best Gift Is Kindness",
+      "skill": "Kindness, Sharing & Gratitude",
+      "age_range": {
+        "min": 3,
+        "max": 8
+      },
+      "description": "Max and Jay help with Christmas lights, Lily shares cookies, and Rosie discovers the joy of being together. A Christmas song about kindness, sharing and gratitude. https://softskillskids.github.io/resources/",
+      "published_at": "2026-12-19T15:00:23+00:00",
+      "page_url": "https://softskillskids.github.io/songs/the-best-gift-is-kindness/",
+      "video_url": "https://www.youtube.com/watch?v=V_kwAdzhF1k",
+      "thumbnail_url": "https://softskillskids.github.io/songs/the-best-gift-is-kindness/video.jpg",
+      "downloads": [
+        {
+          "type": "lyrics",
+          "format": "application/pdf",
+          "url": "https://softskillskids.github.io/songs/the-best-gift-is-kindness/lyrics.pdf"
+        },
+        {
+          "type": "activity_sheet",
+          "format": "application/pdf",
+          "url": "https://softskillskids.github.io/songs/the-best-gift-is-kindness/activity-sheet.pdf"
+        },
+        {
+          "type": "coloring_pages",
+          "format": "application/pdf",
+          "url": "https://softskillskids.github.io/songs/the-best-gift-is-kindness/coloring-pages.pdf"
+        }
+      ],
+      "activity_prompt": "Draw a kind gift without a box.\nWith a grown-up, choose one way to help or share.\nYou can say thank you, too.",
+      "discussion_prompts": [
+        "What kind gift could you give without a box?",
+        "Who could you offer a helping hand to?",
+        "What are you thankful for today?"
+      ],
+      "lesson": null,
+      "quiz_url": "https://softskillskids.github.io/songs/the-best-gift-is-kindness/#quiz",
+      "certificate": {
+        "url": "https://softskillskids.github.io/songs/the-best-gift-is-kindness/#quiz",
+        "creation": "local_browser",
+        "is_qualification": false
+      }
+    },
     {
       "id": "im-sorry-lets-make-it-right",
       "language": "en",
