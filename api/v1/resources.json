@@ -3,8 +3,8 @@
   "publisher": "Soft Skills Kids",
   "site_url": "https://softskillskids.github.io",
   "language": "en",
-  "count": 31,
-  "updated_at": "2026-12-19T15:00:23+00:00",
+  "count": 32,
+  "updated_at": "2026-12-22T15:00:34+00:00",
   "usage": {
     "cost": "free",
     "stated_scope": "home_and_classroom_use",
@@ -20,6 +20,51 @@
     "accepts_child_personal_data": false
   },
   "resources": [
+    {
+      "id": "christmas-can-wait",
+      "language": "en",
+      "title": "Christmas Can Wait",
+      "skill": "Patience & Taking Turns",
+      "age_range": {
+        "min": 3,
+        "max": 8
+      },
+      "description": "Mia waits for cookies to cool, Max and Jay take turns, and Rosie helps while waiting to open presents. A Christmas song about patience and enjoying the moment. https://softskillskids.github.io/resources/",
+      "published_at": "2026-12-22T15:00:34+00:00",
+      "page_url": "https://softskillskids.github.io/songs/christmas-can-wait/",
+      "video_url": "https://www.youtube.com/watch?v=Oq2y77l7Eh0",
+      "thumbnail_url": "https://softskillskids.github.io/songs/christmas-can-wait/video.jpg",
+      "downloads": [
+        {
+          "type": "lyrics",
+          "format": "application/pdf",
+          "url": "https://softskillskids.github.io/songs/christmas-can-wait/lyrics.pdf"
+        },
+        {
+          "type": "activity_sheet",
+          "format": "application/pdf",
+          "url": "https://softskillskids.github.io/songs/christmas-can-wait/activity-sheet.pdf"
+        },
+        {
+          "type": "coloring_pages",
+          "format": "application/pdf",
+          "url": "https://softskillskids.github.io/songs/christmas-can-wait/coloring-pages.pdf"
+        }
+      ],
+      "activity_prompt": "Draw something you can enjoy while waiting.\nWith a grown-up, practise a gentle breath\nand agree whose turn comes next.",
+      "discussion_prompts": [
+        "What helps you when waiting feels hard?",
+        "How can we take turns fairly?",
+        "What can we enjoy while we wait?"
+      ],
+      "lesson": null,
+      "quiz_url": "https://softskillskids.github.io/songs/christmas-can-wait/#quiz",
+      "certificate": {
+        "url": "https://softskillskids.github.io/songs/christmas-can-wait/#quiz",
+        "creation": "local_browser",
+        "is_qualification": false
+      }
+    },
     {
       "id": "the-best-gift-is-kindness",
       "language": "en",
