@@ -3,8 +3,8 @@
   "publisher": "Soft Skills Kids",
   "site_url": "https://softskillskids.github.io",
   "language": "en",
-  "count": 32,
-  "updated_at": "2026-12-22T15:00:34+00:00",
+  "count": 33,
+  "updated_at": "2026-12-25T15:00:32+00:00",
   "usage": {
     "cost": "free",
     "stated_scope": "home_and_classroom_use",
@@ -20,6 +20,51 @@
     "accepts_child_personal_data": false
   },
   "resources": [
+    {
+      "id": "we-make-christmas-together",
+      "language": "en",
+      "title": "We Make Christmas Together",
+      "skill": "Teamwork & Helping",
+      "age_range": {
+        "min": 3,
+        "max": 8
+      },
+      "description": "Max, Mia, Jay, Lily and Rosie share Christmas jobs, help collect fallen ornaments and notice what needs doing at the party. A song about teamwork and contributing in different ways. https://softskillskids.github.io/resources/",
+      "published_at": "2026-12-25T15:00:32+00:00",
+      "page_url": "https://softskillskids.github.io/songs/we-make-christmas-together/",
+      "video_url": "https://www.youtube.com/watch?v=25_aN9RVr4o",
+      "thumbnail_url": "https://softskillskids.github.io/songs/we-make-christmas-together/video.jpg",
+      "downloads": [
+        {
+          "type": "lyrics",
+          "format": "application/pdf",
+          "url": "https://softskillskids.github.io/songs/we-make-christmas-together/lyrics.pdf"
+        },
+        {
+          "type": "activity_sheet",
+          "format": "application/pdf",
+          "url": "https://softskillskids.github.io/songs/we-make-christmas-together/activity-sheet.pdf"
+        },
+        {
+          "type": "coloring_pages",
+          "format": "application/pdf",
+          "url": "https://softskillskids.github.io/songs/we-make-christmas-together/coloring-pages.pdf"
+        }
+      ],
+      "activity_prompt": "Draw one small job you can do safely.\nWith a grown-up, choose different jobs\nand work toward the same happy goal.",
+      "discussion_prompts": [
+        "What small job could you choose?",
+        "How can we help when something goes wrong?",
+        "Can different jobs help us reach the same goal?"
+      ],
+      "lesson": null,
+      "quiz_url": "https://softskillskids.github.io/songs/we-make-christmas-together/#quiz",
+      "certificate": {
+        "url": "https://softskillskids.github.io/songs/we-make-christmas-together/#quiz",
+        "creation": "local_browser",
+        "is_qualification": false
+      }
+    },
     {
       "id": "christmas-can-wait",
       "language": "en",
